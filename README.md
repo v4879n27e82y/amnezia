@@ -1,0 +1,39 @@
+# AmneziaWG / WARP конфиги
+
+## Установка
+
+Установщики не лежат в репозитории: EXE больше лимита GitHub на файл (100 МБ). Скачай их с официального релиза:
+
+- Windows x64: https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_windows_x64.exe
+- Android 11+ ARM64: https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk
+
+Релиз: https://github.com/amnezia-vpn/amnezia-client/releases/tag/5.1.1.10
+
+24 конфига в папке `Канада-конфиги`, по одному на каждый ACTIVE endpoint из Endpoint Lab.
+
+## Источник
+
+- Эндпоинты: `https://awgconfig.com/api/lab`, статус ACTIVE, проверка WireGuard handshake + HTTPS.
+- Конфиги: локальный `amnezia-config-gen 3.2.4`, `/api/warp?mode=awg2&ipv6=1&peerEndpoint=<ip>:<port>`.
+
+## Параметры
+
+- AmneziaWG 2.0 WARP-safe: `I1` uppercase, `S1..S4 = 0`, `H1..H4 = 1..4`, `MTU = 1280`.
+- Полный туннель: `AllowedIPs = 0.0.0.0/0, ::/0`.
+- У каждого файла свой ключ, файлы названы по эндпоинту `Конфиг-IP-порт.conf`.
+
+## Про страну
+
+Все адреса `162.159.192.x` принадлежат Cloudflare. GeoIP (ip-api.com) определяет их как Канада, Торонто. Это anycast: реальный выход зависит от маршрутизации до ближайшего Point of Presence и геолокацией из другой сети может отличаться.
+
+## LTE
+
+Отдельные папки `LTE-Финляндия`, `LTE-Польша`, `LTE-Германия` — по одному конфигу на `tel.*` сервер:
+
+| Папка | Endpoint |
+| --- | --- |
+| `LTE-Финляндия` | `144.31.28.209:3138` |
+| `LTE-Польша` | `45.192.12.193:987` |
+| `LTE-Германия` | `217.60.183.64:890` |
+
+Конфиги сгенерированы тем же инструментом с `mobile=1`: `Jc=3`, `Jmin=64`, `Jmax=128`, только IPv4. Лежат отдельно от PC-конфигов. Эндпоинты `llimonix` могут требовать регистрации в Telegram-боте генератора.
