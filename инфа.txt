@@ -2,10 +2,11 @@
 
 УСТАНОВКА
 
-Установщики в репозиторий не входят. Скачай с официального релиза 5.1.1.10:
+Установщики в репозиторий не входят. Скачай из релиза этого репозитория:
+github.com/v4879n27e82y/amnezia/releases/tag/installers-5.1.1.10
 
 Для ПК (Windows x64):
-github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_windows_x64.exe
+github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Windows-x64.exe
   1. Запусти скачанный EXE.
   2. SmartScreen: «Подробнее» → «Выполнить всё равно».
   3. «Да» на запрос контроля учётных записей.
@@ -13,7 +14,7 @@ github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.
   5. AmneziaVPN откроется сам, иначе найди в меню «Пуск».
 
 Для телефона (Android 11+, arm64):
-github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk
+github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Android-arm64.apk
   1. Скопируй APK на телефон (кабель, облако или Telegram самому себе).
   2. Открой файл, разреши установку из неизвестных источников.
   3. «Установить», дождись окончания.

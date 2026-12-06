@@ -2,12 +2,13 @@
 
 ## Установка
 
-Установщики не лежат в репозитории: EXE больше лимита GitHub на файл (100 МБ). Скачай их с официального релиза:
+Установщики не лежат в репозитории: EXE больше лимита GitHub на файл (100 МБ). Скачай их из релиза этого репозитория:
 
-- Windows x64: https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_windows_x64.exe
-- Android 11+ ARM64: https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk
+- Windows x64: https://github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Windows-x64.exe
+- Android 11+ ARM64: https://github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Android-arm64.apk
 
-Релиз: https://github.com/amnezia-vpn/amnezia-client/releases/tag/5.1.1.10
+Релиз: https://github.com/v4879n27e82y/amnezia/releases/tag/installers-5.1.1.10
+Официальный источник: https://github.com/amnezia-vpn/amnezia-client/releases/tag/5.1.1.10
 
 24 конфига в папке `Канада-конфиги(универсальные кфг)`, по одному на каждый ACTIVE endpoint из Endpoint Lab.
 
