@@ -2,8 +2,9 @@
 
 УСТАНОВКА
 
-Установщики в репозиторий не входят. Скачай из релиза этого репозитория:
+Установщики есть в репозитории через Git LFS и в релизе:
 github.com/v4879n27e82y/amnezia/releases/tag/installers-5.1.1.10
+При клонировании репозитория выполни git lfs pull, иначе файлы будут заглушками.
 
 Для ПК (Windows x64):
 github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Windows-x64.exe

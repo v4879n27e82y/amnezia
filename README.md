@@ -2,7 +2,7 @@
 
 ## Установка
 
-Установщики не лежат в репозитории: EXE больше лимита GitHub на файл (100 МБ). Скачай их из релиза этого репозитория:
+Установщики лежат в репозитории через Git LFS (EXE больше лимита GitHub на обычный файл — 100 МБ) и дублируются в релизе. При клонировании выполни `git lfs pull`. Прямые ссылки из релиза:
 
 - Windows x64: https://github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Windows-x64.exe
 - Android 11+ ARM64: https://github.com/v4879n27e82y/amnezia/releases/download/installers-5.1.1.10/AmneziaVPN-5.1.1.10-Android-arm64.apk
